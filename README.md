@@ -1,4 +1,8 @@
-#Time Series Analysis
+# Tesla stock analysis
+
+[Download the presentation](tesla-stock-analysis.pptx)
+
+## Time series analysis
 
 Tesla Stock Forecasting by Time Series Models By getting the Tesla Company’s stock information (NASDAQ: TSLA) through the Yahoo Finance. This project will apply the time series analysis methods to investigate the TSLA’s basic information, decompose the TLSA’s time series.
 The exponential smoothing methods to forecast the TSLA’s price in the coming 365 days, and then will use
@@ -37,3 +41,9 @@ Summary
 In this section, we use the TESLA stock data as time series. We decompose it and use the HoltWinter exponential smoothing and ARIMA to forecast the future stock price. The basic procedures are as the following figure.
 
 The other thing is we should always to analysis the errors and tune model parameters to achieve the better results. summary
+
+## Credits and sources
+
+The time series discussion adapts [Pyligent’s Tesla analysis in R](https://github.com/Pyligent/Telsa-Stock-Analysis-R-/tree/335407267057ca25f352b4fb1c104f0310ded07a). The presentation identifies Yahoo Finance as the source of the TSLA price data.
+
+[Source snapshot](https://github.com/Sayed-Mahdi/Tesla_Stock_Analysis/tree/c35beecd661ff74f489e35c02ba93897bdb0f4c1) · The original Git history records commits by Shankar Gurjar.
